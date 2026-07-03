@@ -1,0 +1,64 @@
+<p align="center">
+  <img src="assets/foldere-icon.png" width="112" alt="Ícone do Folderê">
+</p>
+
+<h1 align="center">Folderê</h1>
+
+<p align="center">
+  Pastas bonitas e personalizáveis para organizar aplicativos diretamente na Área de Trabalho do Windows.
+</p>
+
+<p align="center">
+  <a href="https://github.com/MatheusAyresRezende/foldere/releases/latest"><strong>Baixar a versão mais recente</strong></a>
+</p>
+
+## Sobre
+
+O Folderê traz para o Windows a experiência prática das pastas de aplicativos de um celular. Crie pastas flutuantes, arraste atalhos para dentro e personalize cada detalhe sem alterar ou desinstalar seus programas.
+
+## Recursos
+
+- Estilos clássico, quadrado, vidro e circular.
+- Cores, transparência e tamanho configuráveis por pasta.
+- Prévia com quatro ou nove aplicativos.
+- Arrastar para importar, mover e reorganizar atalhos.
+- Busca rápida e navegação por teclado.
+- Encaixe em grade e bloqueio de posição.
+- Backup, restauração, diagnóstico e desfazer.
+- Inicialização rápida junto do Windows.
+- Interface em português e inglês.
+- Atualizações automáticas quando o canal de releases estiver habilitado.
+
+## Instalação
+
+1. Abra a página de [Releases](https://github.com/MatheusAyresRezende/foldere/releases/latest).
+2. Baixe o arquivo `Foldere-Setup-x.y.z.exe`.
+3. Execute o instalador e siga as etapas apresentadas.
+
+O Windows pode exibir um alerta do SmartScreen enquanto o aplicativo não possui certificado de assinatura digital. Confira o hash SHA-256 informado em cada Release antes de instalar.
+
+## Privacidade
+
+O Folderê funciona localmente. Pastas, preferências, atalhos internos e backups ficam no computador do usuário. Consulte [PRIVACY.md](PRIVACY.md).
+
+## Código-fonte
+
+Este repositório é destinado somente à distribuição, documentação e acompanhamento de versões. O código-fonte do aplicativo não faz parte deste repositório.
+
+---
+
+## English
+
+Folderê creates beautiful, customizable app folders directly on the Windows desktop.
+
+### Highlights
+
+- Classic, rounded, glass and circular styles.
+- Per-folder colors, transparency and size.
+- Four- or nine-app previews.
+- Drag-and-drop importing and organization.
+- Search, keyboard navigation, grid snapping and position locking.
+- Backup, restore, diagnostics and undo.
+- Portuguese and English interface.
+
+Download the latest installer from the [Releases page](https://github.com/MatheusAyresRezende/foldere/releases/latest).
