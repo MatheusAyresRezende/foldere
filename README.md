@@ -16,6 +16,8 @@
 
 O Folderê traz para o Windows a experiência prática das pastas de aplicativos de um celular. Crie pastas flutuantes, arraste atalhos para dentro e personalize cada detalhe sem alterar ou desinstalar seus programas.
 
+Criado e desenvolvido por **Matheus Ayres Rezende**.
+
 ## Recursos
 
 - Estilos clássico, quadrado, vidro e circular.
@@ -50,6 +52,8 @@ Este repositório é destinado somente à distribuição, documentação e acomp
 ## English
 
 Folderê creates beautiful, customizable app folders directly on the Windows desktop.
+
+Created and developed by **Matheus Ayres Rezende**.
 
 ### Highlights
 
