@@ -21,11 +21,12 @@ Criado e desenvolvido por **Matheus Ayres Rezende**.
 ## Recursos
 
 - Estilos clássico, quadrado, vidro e circular.
-- Cores, transparência e tamanho configuráveis por pasta.
+- Cores, transparência e tamanho de 65% a 180% configuráveis por pasta.
 - Prévia com quatro ou nove aplicativos.
 - Arrastar para importar, mover e reorganizar atalhos.
 - Busca rápida e navegação por teclado.
-- Encaixe em grade e bloqueio de posição.
+- Grade inteligente sem sobreposição e bloqueio de posição.
+- Posições preservadas por monitor após hibernação ou troca de tela.
 - Backup, restauração, diagnóstico e desfazer.
 - Inicialização rápida junto do Windows.
 - Interface em português e inglês.
@@ -58,10 +59,11 @@ Created and developed by **Matheus Ayres Rezende**.
 ### Highlights
 
 - Classic, rounded, glass and circular styles.
-- Per-folder colors, transparency and size.
+- Per-folder colors, transparency and sizing from 65% to 180%.
 - Four- or nine-app previews.
 - Drag-and-drop importing and organization.
-- Search, keyboard navigation, grid snapping and position locking.
+- Search, keyboard navigation, collision-free grid snapping and position locking.
+- Monitor-aware positions restored after hibernation or display changes.
 - Backup, restore, diagnostics and undo.
 - Portuguese and English interface.
 
