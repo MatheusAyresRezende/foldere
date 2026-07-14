@@ -26,9 +26,10 @@ Criado e desenvolvido por **Matheus Ayres Rezende**.
 - Arrastar para importar, mover e reorganizar atalhos.
 - Busca rápida e navegação por teclado.
 - Grade inteligente sem sobreposição e bloqueio de posição.
-- Posições preservadas por monitor após hibernação ou troca de tela.
+- Modo para seguir automaticamente o monitor principal, com migração de todas as pastas em um clique.
+- Posições restauradas após hibernação, troca de tela, resolução ou DPI.
 - Backup, restauração, diagnóstico e desfazer.
-- Inicialização rápida junto do Windows.
+- Inicialização silenciosa e carregamento rápido junto do Windows.
 - Interface em português e inglês.
 - Atualizações automáticas quando o canal de releases estiver habilitado.
 
@@ -63,8 +64,10 @@ Created and developed by **Matheus Ayres Rezende**.
 - Four- or nine-app previews.
 - Drag-and-drop importing and organization.
 - Search, keyboard navigation, collision-free grid snapping and position locking.
-- Monitor-aware positions restored after hibernation or display changes.
+- Automatically follows the primary display, with one-click migration for every folder.
+- Positions restored after hibernation, display, resolution or DPI changes.
 - Backup, restore, diagnostics and undo.
+- Silent, faster startup with Windows.
 - Portuguese and English interface.
 
 Download the latest installer from the [Releases page](https://github.com/MatheusAyresRezende/foldere/releases/latest).
