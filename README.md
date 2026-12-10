@@ -29,7 +29,7 @@ Criado e desenvolvido por **Matheus Ayres Rezende**.
 - Pastas mantidas atrás dos aplicativos abertos após iniciar ou sair da hibernação.
 - Limpeza automática de atalhos de programas desinstalados, com opção de desfazer.
 - Abertura pelo atalho original para preservar argumentos, permissões e launchers de jogos.
-- Modo para seguir automaticamente o monitor principal, com migração de todas as pastas em um clique.
+- Modo para seguir automaticamente o monitor principal, com perfis independentes de layout por monitor e migração de todas as pastas em um clique.
 - Posições restauradas após hibernação, troca de tela, resolução ou DPI.
 - Backup, restauração, diagnóstico e desfazer.
 - Inicialização silenciosa e carregamento rápido junto do Windows.
@@ -70,7 +70,7 @@ Created and developed by **Matheus Ayres Rezende**.
 - Folders remain behind open applications after startup or hibernation.
 - Automatic cleanup of shortcuts for uninstalled programs, with undo support.
 - Original shortcuts are used to preserve arguments, permissions and game launchers.
-- Automatically follows the primary display, with one-click migration for every folder.
+- Automatically follows the primary display with independent per-monitor layout profiles and one-click migration for every folder.
 - Positions restored after hibernation, display, resolution or DPI changes.
 - Backup, restore, diagnostics and undo.
 - Silent, faster startup with Windows.
